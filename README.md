@@ -51,8 +51,6 @@ import torch
 import torch.nn as nn
 from torch.utils.data import DataLoader, TensorDataset
 
-print('Name: RAMYA P')
-print('Register Number: 212223240137')
 ## Step 1: Load and Preprocess Data
 # Load training and test datasets
 df_train = pd.read_csv('trainset.csv')
